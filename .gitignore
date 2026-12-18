@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local database (each person creates their own; it holds personal tasks)
+database.db
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
